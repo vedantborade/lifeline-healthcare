@@ -1,5 +1,7 @@
 # 🏥 LIFELINE – Emergency & Healthcare Management System
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2ea44f?style=flat-square)](https://vedantborade.github.io/lifeline-healthcare/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+
 > **Design Thinking & Healthcare Engineering Course Project**  
 > *"Every Second Matters. Every Life Counts."*
 
