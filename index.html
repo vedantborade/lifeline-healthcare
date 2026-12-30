@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LIFELINE – Emergency & Healthcare Management System</title>
+  <meta name="description" content="LIFELINE is a modern healthcare and emergency management platform connecting users to blood donors, verified hospital contacts, ambulance hotlines, and essential emergency services.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Emergency Hotline Bar (National Emergency Hotline India) -->
+  <div class="emergency-alert-strip">
+    <div class="container strip-content">
+      <div class="strip-notice">
+        <span class="sos-pill"><i class="fa-solid fa-triangle-exclamation"></i> CRITICAL EMERGENCY</span>
+        <span>For immediate life-threatening emergencies, dial national helplines directly:</span>
+      </div>
+      <div class="quick-hotlines">
+        <a href="tel:112" class="hotline-btn btn-112" title="All-in-One National Emergency"><i class="fa-solid fa-phone-volume"></i> 112 (All Emergency)</a>
+        <a href="tel:108" class="hotline-btn btn-108" title="Emergency Medical & Ambulance"><i class="fa-solid fa-truck-medical"></i> 108 (Ambulance)</a>
+        <a href="tel:102" class="hotline-btn btn-102" title="Maternal & Child Transport"><i class="fa-solid fa-heart-pulse"></i> 102 (Free Transport)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <header class="navbar-wrapper">
+    <div class="container navbar-container">
+      <a href="#" class="brand-logo" data-navigate="home">
+        <div class="brand-badge">
+          <i class="fa-solid fa-hand-holding-medical"></i>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-name">LIFELINE</span>
+          <span class="brand-tagline">Healthcare & Emergency Hub</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <button class="nav-link active" data-navigate="home"><i class="fa-solid fa-house-medical"></i> Home</button>
+        <button class="nav-link" data-navigate="donors"><i class="fa-solid fa-droplet text-red"></i> Blood Donors</button>
+        <button class="nav-link" data-navigate="hospitals"><i class="fa-solid fa-hospital text-blue"></i> Hospital Finder</button>
+        <button class="nav-link" data-navigate="ambulance"><i class="fa-solid fa-truck-medical text-amber"></i> Ambulance</button>
+        <button class="nav-link" data-navigate="contacts"><i class="fa-solid fa-phone-flip text-green"></i> Emergency Directory</button>
+        <button class="nav-link" data-navigate="dashboard"><i class="fa-solid fa-user-shield"></i> My Dashboard</button>
+        <button class="nav-link nav-link-viva" data-navigate="design-thinking"><i class="fa-solid fa-lightbulb"></i> Design Thinking</button>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <a href="#quick-sos" class="btn-sos-pulse" id="sos-trigger-btn">
+          <i class="fa-solid fa-bell"></i> Quick SOS
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area (Dynamic Multi-Section View) -->
+  <main class="main-content">
+
+    <!-- ========================================================================= -->
+    <!-- SECTION 1: HOME PAGE -->
+    <!-- ========================================================================= -->
+    <section id="section-home" class="page-section active">
+
+      <!-- Hero Section -->
+      <div class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <div class="hero-badge">
+              <i class="fa-solid fa-shield-heart"></i> Rapid Emergency & Healthcare Portal
+            </div>
+            <h1 class="hero-heading">
+              Every Second Matters. <br>
+              <span class="text-highlight">Every Life Counts.</span>
+            </h1>
+            <p class="hero-description">
+              LIFELINE connects citizens directly with voluntary blood donors, verified hospital emergency desks, ambulance fleets, and critical 24/7 helplines in one unified, zero-delay portal.
+            </p>
+            <div class="hero-cta-group">
+              <button class="btn-primary-urgent" data-navigate="ambulance">
+                <i class="fa-solid fa-truck-medical"></i> Call Ambulance (108/112)
+              </button>
+              <button class="btn-secondary-action" data-navigate="donors">
+                <i class="fa-solid fa-droplet"></i> Find Blood Donors
+              </button>
+              <button class="btn-outline-action" data-navigate="hospitals">
+                <i class="fa-solid fa-hospital"></i> Locate Hospitals
+              </button>
+            </div>
+
+            <!-- Trust Metrics / Quick Counters -->
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <strong id="counter-donors">12+</strong>
+                <span>Demo Blood Donors</span>
+              </div>
+              <div class="metric-divider"></div>
+              <div class="metric-item">
+                <strong id="counter-hospitals">15+</strong>
+                <span>Sample Hospitals</span>
+              </div>
+              <div class="metric-divider"></div>
+              <div class="metric-item">
+                <strong>24/7</strong>
+                <span>Emergency Access</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card-display">
+              <div class="hero-sos-card">
+                <div class="sos-card-header">
+                  <div class="sos-pulse-ring">
+                    <i class="fa-solid fa-phone-volume"></i>
+                  </div>
+                  <div>
+                    <h4>Immediate Assistance</h4>
+                    <p>One-Tap Direct Dialing</p>
+                  </div>
+                </div>
+                <div class="sos-card-body">
+                  <a href="tel:112" class="sos-dial-card">
+                    <span class="sos-dial-num">112</span>
+                    <span class="sos-dial-name">National Emergency Services (Police, Fire, Medical)</span>
+                    <i class="fa-solid fa-phone"></i>
+                  </a>
+                  <a href="tel:108" class="sos-dial-card dial-ambulance">
+                    <span class="sos-dial-num">108</span>
+                    <span class="sos-dial-name">Free State Medical Emergency & Ambulance</span>
+                    <i class="fa-solid fa-phone"></i>
+                  </a>
+                </div>
+                <div class="sos-card-disclaimer">
+                  <i class="fa-solid fa-circle-info"></i> Calls connect to actual telecom lines. Free of charge across India.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Access Hub Cards -->
+      <div class="quick-hub-section">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">Essential Services</span>
+            <h2 class="section-title">Instant Healthcare Access Hub</h2>
+            <p class="section-subtitle">Navigate rapidly to the exact service you need without filling out lengthy paperwork.</p>
+          </div>
+
+          <div class="hub-cards-grid">
+            <!-- Card 1: Blood Donation -->
+            <div class="hub-card card-donors" data-navigate="donors">
+              <div class="hub-icon-wrap bg-red-soft text-red">
+                <i class="fa-solid fa-droplet"></i>
+              </div>
+              <h3>Blood Donor Network</h3>
+              <p>Find voluntary blood donors categorized by blood group (A+, B+, O+, AB-) and city. Register as a proud donor.</p>
+              <div class="hub-card-link">
+                <span>Access Donor Directory</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
+
+            <!-- Card 2: Hospitals -->
+            <div class="hub-card card-hospitals" data-navigate="hospitals">
+              <div class="hub-icon-wrap bg-blue-soft text-blue">
+                <i class="fa-solid fa-hospital"></i>
+              </div>
+              <h3>Hospital Finder</h3>
+              <p>Locate major multispecialty and government hospitals, view emergency trauma contacts, and get GPS map directions.</p>
+              <div class="hub-card-link">
+                <span>Search Hospitals</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
+
+            <!-- Card 3: Ambulance -->
+            <div class="hub-card card-ambulance" data-navigate="ambulance">
+              <div class="hub-icon-wrap bg-amber-soft text-amber">
+                <i class="fa-solid fa-truck-medical"></i>
+              </div>
+              <h3>Ambulance Assistance</h3>
+              <p>Quickly access Government 108/102 fleet numbers and certified private Basic & Advanced Life Support (BLS/ALS) services.</p>
+              <div class="hub-card-link">
+                <span>Find Ambulance</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
+
+            <!-- Card 4: Emergency Contacts -->
+            <div class="hub-card card-contacts" data-navigate="contacts">
+              <div class="hub-icon-wrap bg-green-soft text-green">
+                <i class="fa-solid fa-phone-flip"></i>
+              </div>
+              <h3>Emergency Directory</h3>
+              <p>Official verified national emergency numbers including Police, Disaster Management (NDRF), Women, and Tele-MANAS.</p>
+              <div class="hub-card-link">
+                <span>View All Numbers</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Purpose & Empathy Section (Design Thinking Alignment) -->
+      <div class="purpose-section">
+        <div class="container purpose-grid">
+          <div class="purpose-info">
+            <span class="section-tag">Human-Centered Engineering</span>
+            <h2 class="section-title">Why LIFELINE Was Created</h2>
+            <p class="purpose-lead">
+              During medical emergencies, panic and information fragmentation cause critical delays during the <strong>"Golden Hour"</strong>—the first 60 minutes when medical intervention is most critical to saving human life.
+            </p>
+            <div class="purpose-points">
+              <div class="purpose-point">
+                <div class="point-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <div>
+                  <h4>Zero-Latency Access</h4>
+                  <p>Eliminates complex login forms or paywalls so users reach hotlines and donor contacts within seconds.</p>
+                </div>
+              </div>
+              <div class="purpose-point">
+                <div class="point-icon"><i class="fa-solid fa-users-viewfinder"></i></div>
+                <div>
+                  <h4>Community Blood Solidarity</h4>
+                  <p>Empowers voluntary donors to register their contact info to support emergency patient requests locally.</p>
+                </div>
+              </div>
+              <div class="purpose-point">
+                <div class="point-icon"><i class="fa-solid fa-shield-virus"></i></div>
+                <div>
+                  <h4>Responsible Safety Principles</h4>
+                  <p>Explicitly labels sample demonstration data and instructs citizens to call official government dispatchers directly.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="purpose-card">
+            <div class="golden-hour-box">
+              <div class="hour-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+              <h3>The Golden Hour Rule</h3>
+              <p>In emergency trauma care, swift access to an ambulance and immediate emergency room contact increases survival probability by up to <strong>80%</strong>.</p>
+              <div class="quote-box">
+                <i class="fa-solid fa-quote-left"></i>
+                <em>"Every second wasted searching through unverified social media posts is a second lost in patient stabilization."</em>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- SECTION 2: BLOOD DONOR MANAGEMENT -->
+    <!-- ========================================================================= -->
+    <section id="section-donors" class="page-section">
+      <div class="container">
+
+        <!-- Header -->
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag text-red"><i class="fa-solid fa-droplet"></i> Blood Bank & Donor Network</span>
+            <h2 class="section-title">Voluntary Blood Donors</h2>
+            <p class="section-subtitle">Search registered donors by blood type and city, or register yourself to save lives.</p>
+          </div>
+          <button class="btn-primary-red" id="open-register-donor-btn">
+            <i class="fa-solid fa-user-plus"></i> Register as a Blood Donor
+          </button>
+        </div>
+
+        <!-- Safety Notice Badge -->
+        <div class="safety-alert-banner">
+          <i class="fa-solid fa-circle-exclamation"></i>
+          <div>
+            <strong>Demonstration & Educational Data Notice:</strong> The donor directory contains sample records for academic evaluation. In real emergency situations, please contact certified regional Blood Banks or the <strong>e-RaktKosh National Portal</strong>.
+          </div>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="filter-card">
+          <div class="filter-grid">
+            <div class="filter-group">
+              <label for="filter-blood-group"><i class="fa-solid fa-droplet text-red"></i> Blood Group</label>
+              <select id="filter-blood-group" class="form-control">
+                <option value="ALL">All Blood Groups</option>
+                <option value="A+">A+ (A Positive)</option>
+                <option value="A-">A- (A Negative)</option>
+                <option value="B+">B+ (B Positive)</option>
+                <option value="B-">B- (B Negative)</option>
+                <option value="O+">O+ (O Positive - Universal RBC)</option>
+                <option value="O-">O- (O Negative - Universal Donor)</option>
+                <option value="AB+">AB+ (AB Positive - Universal Recipient)</option>
+                <option value="AB-">AB- (AB Negative)</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-donor-city"><i class="fa-solid fa-city"></i> City / Location</label>
+              <input type="text" id="filter-donor-city" class="form-control" placeholder="Search city (e.g., Delhi, Mumbai, Pune)...">
+            </div>
+
+            <div class="filter-actions">
+              <button id="reset-donor-filter-btn" class="btn-secondary-sm">
+                <i class="fa-solid fa-rotate-left"></i> Reset Filter
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Donor Cards List -->
+        <div class="donors-grid" id="donors-container">
+          <!-- Dynamically populated via JS -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- SECTION 3: HOSPITAL FINDER -->
+    <!-- ========================================================================= -->
+    <section id="section-hospitals" class="page-section">
+      <div class="container">
+
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag text-blue"><i class="fa-solid fa-hospital"></i> 24/7 Healthcare Facilities</span>
+            <h2 class="section-title">Hospital Finder & Emergency Desks</h2>
+            <p class="section-subtitle">Find accredited hospitals, casualty numbers, ICU capabilities, and direct GPS navigation.</p>
+          </div>
+        </div>
+
+        <!-- Safety Notice Badge -->
+        <div class="safety-alert-banner banner-blue">
+          <i class="fa-solid fa-info-circle"></i>
+          <div>
+            <strong>Facility Notice:</strong> Sample hospital entries provide verified representative helpline formats. This website does not claim live bed or ICU availability—please call the casualty desk directly to confirm admission status before departure.
+          </div>
+        </div>
+
+        <!-- Hospital Search & Filter -->
+        <div class="filter-card">
+          <div class="filter-grid">
+            <div class="filter-group flex-2">
+              <label for="search-hospital-query"><i class="fa-solid fa-magnifying-glass"></i> Search Hospital Name / Speciality</label>
+              <input type="text" id="search-hospital-query" class="form-control" placeholder="e.g. AIIMS, Fortis, Apollo, Trauma, Cardiology...">
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-hospital-city"><i class="fa-solid fa-location-dot"></i> City Filter</label>
+              <select id="filter-hospital-city" class="form-control">
+                <option value="ALL">All Cities</option>
+                <option value="New Delhi">New Delhi</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Bengaluru">Bengaluru</option>
+                <option value="Pune">Pune</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Kolkata">Kolkata</option>
+              </select>
+            </div>
+
+            <div class="filter-actions">
+              <button id="reset-hospital-filter-btn" class="btn-secondary-sm">
+                <i class="fa-solid fa-rotate-left"></i> Reset
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hospitals Grid -->
+        <div class="hospitals-grid" id="hospitals-container">
+          <!-- Dynamically populated via JS -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- SECTION 4: AMBULANCE ASSISTANCE -->
+    <!-- ========================================================================= -->
+    <section id="section-ambulance" class="page-section">
+      <div class="container">
+
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag text-amber"><i class="fa-solid fa-truck-medical"></i> Rapid Transit Support</span>
+            <h2 class="section-title">Ambulance Services & Dispatch Guide</h2>
+            <p class="section-subtitle">Connect instantly to government emergency transit fleets and private life support providers.</p>
+          </div>
+        </div>
+
+        <!-- Critical Notice -->
+        <div class="safety-alert-banner banner-red">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div>
+            <strong>Crucial Dispatch Disclaimer:</strong> This web portal does <em>not</em> operate an automated GPS fleet dispatch. In acute emergencies, always <strong>call 108 or 112 directly</strong> from your telephone to speak immediately with state medical dispatchers.
+          </div>
+        </div>
+
+        <!-- Master Ambulance Hotline Cards -->
+        <div class="ambulance-master-grid">
+          <div class="ambulance-hero-card">
+            <div class="amb-badge"><i class="fa-solid fa-shield"></i> Official Government Fleet</div>
+            <div class="amb-number">108</div>
+            <h3>National Emergency Medical Service (EMS)</h3>
+            <p>24x7 Free emergency ambulance with trained paramedics. Covers acute trauma, heart attacks, stroke, and road accidents.</p>
+            <div class="amb-actions">
+              <a href="tel:108" class="btn-amb-dial"><i class="fa-solid fa-phone-volume"></i> Call 108 Immediately</a>
+            </div>
+          </div>
+
+          <div class="ambulance-hero-card card-maternal">
+            <div class="amb-badge"><i class="fa-solid fa-heart"></i> Maternal &amp; Neonatal</div>
+            <div class="amb-number">102</div>
+            <h3>Free Mother &amp; Child Transport Service</h3>
+            <p>Specialized referral transport for pregnant women, institutional deliveries, and sick infants under government health schemes.</p>
+            <div class="amb-actions">
+              <a href="tel:102" class="btn-amb-dial btn-secondary-dial"><i class="fa-solid fa-phone-volume"></i> Call 102 Immediately</a>
+            </div>
+          </div>
+
+          <div class="ambulance-hero-card card-all">
+            <div class="amb-badge"><i class="fa-solid fa-building-shield"></i> Unified Central Hotline</div>
+            <div class="amb-number">112</div>
+            <h3>Emergency Response Support System (ERSS)</h3>
+            <p>Pan-India single emergency number integrating Police, Fire, and Medical assistance with rapid GPS triangulation.</p>
+            <div class="amb-actions">
+              <a href="tel:112" class="btn-amb-dial btn-emergency-dial"><i class="fa-solid fa-phone-volume"></i> Call 112 Immediately</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter Sample City Fleets -->
+        <div class="city-ambulance-box">
+          <div class="box-header">
+            <h3><i class="fa-solid fa-map-location-dot"></i> Sample City Ambulance Fleet Directory</h3>
+            <div class="city-selector-wrap">
+              <label for="ambulance-city-select">Select City:</label>
+              <select id="ambulance-city-select" class="form-control form-control-sm">
+                <option value="ALL">All Cities</option>
+                <option value="New Delhi">New Delhi</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Bengaluru">Bengaluru</option>
+                <option value="Pune">Pune</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="ambulance-cards-grid" id="ambulance-container">
+            <!-- Dynamically populated via JS -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- SECTION 5: EMERGENCY CONTACTS DIRECTORY -->
+    <!-- ========================================================================= -->
+    <section id="section-contacts" class="page-section">
+      <div class="container">
+
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag text-green"><i class="fa-solid fa-phone-flip"></i> National Directory</span>
+            <h2 class="section-title">Emergency Helplines (India)</h2>
+            <p class="section-subtitle">Verified toll-free emergency phone numbers accessible 24/7 across all telecommunication operators.</p>
+          </div>
+        </div>
+
+        <!-- Contacts Table / Cards Grid -->
+        <div class="emergency-contacts-grid" id="contacts-container">
+          <!-- Dynamically populated via JS -->
+        </div>
+
+        <!-- Offline / First Aid Guidance Card -->
+        <div class="first-aid-banner">
+          <div class="first-aid-icon"><i class="fa-solid fa-kit-medical"></i></div>
+          <div class="first-aid-text">
+            <h3>Emergency Golden Rule While Calling</h3>
+            <p>
+              When calling any emergency helpline, stay calm and clearly state: 
+              <strong>(1) Exact Location / Landmark</strong>, 
+              <strong>(2) Nature of Emergency</strong> (trauma, chest pain, breathing distress), 
+              <strong>(3) Number and condition of patients</strong>, and 
+              <strong>(4) Your phone number</strong> so dispatchers can call back.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- SECTION 6: USER DASHBOARD & PROFILE -->
+    <!-- ========================================================================= -->
+    <section id="section-dashboard" class="page-section">
+      <div class="container">
+
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag"><i class="fa-solid fa-user-shield"></i> Local Session Control</span>
+            <h2 class="section-title">User Dashboard &amp; Demo Records</h2>
+            <p class="section-subtitle">View and manage your registered donor status, saved contacts, and LocalStorage records.</p>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <!-- Left Column: User Profile & ICE Contacts -->
+          <div class="dash-column">
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-id-card text-blue"></i> Personal Emergency Profile</h3>
+                <span class="pill-local">Stored in Browser LocalStorage</span>
+              </div>
+              <form id="profile-form" class="dash-form">
+                <div class="form-row">
+                  <div class="form-group flex-2">
+                    <label for="prof-name">Full Name</label>
+                    <input type="text" id="prof-name" class="form-control" placeholder="Enter your full name">
+                  </div>
+                  <div class="form-group">
+                    <label for="prof-blood">Blood Group</label>
+                    <select id="prof-blood" class="form-control">
+                      <option value="">Unknown</option>
+                      <option value="A+">A+</option>
+                      <option value="A-">A-</option>
+                      <option value="B+">B+</option>
+                      <option value="B-">B-</option>
+                      <option value="O+">O+</option>
+                      <option value="O-">O-</option>
+                      <option value="AB+">AB+</option>
+                      <option value="AB-">AB-</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="prof-city">City</label>
+                    <input type="text" id="prof-city" class="form-control" placeholder="Your City">
+                  </div>
+                  <div class="form-group">
+                    <label for="prof-phone">Phone Number</label>
+                    <input type="tel" id="prof-phone" class="form-control" placeholder="10-digit mobile">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="prof-ice"><i class="fa-solid fa-heart-circle-bolt text-red"></i> In Case of Emergency (ICE) Contact</label>
+                  <input type="text" id="prof-ice" class="form-control" placeholder="Name & Phone of Guardian / Relative">
+                </div>
+
+                <button type="submit" class="btn-primary-blue">
+                  <i class="fa-solid fa-floppy-disk"></i> Save Emergency Profile
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Right Column: My Registered Donor Record & Storage Reset -->
+          <div class="dash-column">
+            <!-- Registered Donor Card -->
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-droplet text-red"></i> My Registered Blood Donor Record</h3>
+              </div>
+              <div id="user-donor-status-box">
+                <!-- Dynamically populated via JS -->
+              </div>
+            </div>
+
+            <!-- LocalStorage Management -->
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <h3><i class="fa-solid fa-database"></i> Demo Data Management</h3>
+              </div>
+              <p class="dash-desc">
+                Reset sample donors, sample hospitals, and demo records back to initial states for fresh college presentations and viva tests.
+              </p>
+              <div class="dash-btn-group">
+                <button id="btn-seed-data" class="btn-secondary-action">
+                  <i class="fa-solid fa-arrows-rotate"></i> Restore Sample Demo Data
+                </button>
+                <button id="btn-clear-all" class="btn-danger-outline">
+                  <i class="fa-solid fa-trash-can"></i> Clear All Saved Records
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- SECTION 7: DESIGN THINKING & VIVA GUIDE -->
+    <!-- ========================================================================= -->
+    <section id="section-design-thinking" class="page-section">
+      <div class="container">
+
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag text-amber"><i class="fa-solid fa-lightbulb"></i> Academic Defense &amp; Methodology</span>
+            <h2 class="section-title">Design Thinking Methodology Guide</h2>
+            <p class="section-subtitle">How the 5 stages of human-centered Design Thinking were applied to engineer LIFELINE.</p>
+          </div>
+        </div>
+
+        <!-- 5 Stages Grid -->
+        <div class="dt-stages-grid">
+          <!-- Stage 1 -->
+          <div class="dt-stage-card">
+            <div class="dt-stage-num">01</div>
+            <div class="dt-stage-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+            <h3>Stage 1: Empathize</h3>
+            <p class="dt-subtitle">Understanding the User Distress</p>
+            <ul>
+              <li><strong>User Pain Point:</strong> In medical emergencies, family members face overwhelming panic and cognitive overload.</li>
+              <li><strong>Field Insight:</strong> Dialing outdated phone numbers or scrolling social media for blood donors wastes irreplaceable "Golden Hour" minutes.</li>
+              <li><strong>Needs Identified:</strong> One-tap phone links, prominent numbers (112/108), zero login barrier.</li>
+            </ul>
+          </div>
+
+          <!-- Stage 2 -->
+          <div class="dt-stage-card">
+            <div class="dt-stage-num">02</div>
+            <div class="dt-stage-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <h3>Stage 2: Define</h3>
+            <p class="dt-subtitle">Formulating the Problem Statement</p>
+            <div class="problem-statement-box">
+              <em>"How might we design a lightweight, reliable, zero-latency emergency portal that enables anyone to connect with blood donors, hospitals, and ambulances within 15 seconds without being blocked by registration forms?"</em>
+            </div>
+          </div>
+
+          <!-- Stage 3 -->
+          <div class="dt-stage-card">
+            <div class="dt-stage-num">03</div>
+            <div class="dt-stage-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3>Stage 3: Ideate</h3>
+            <p class="dt-subtitle">Brainstorming Solutions</p>
+            <ul>
+              <li>High-contrast clinical color scheme (White, Medical Crimson, Navy).</li>
+              <li>Separation of donor directory by blood group and city.</li>
+              <li>Local-first persistence using browser LocalStorage for 100% offline access.</li>
+              <li>Clear safety disclaimers to prevent false hope or delayed emergency dialing.</li>
+            </ul>
+          </div>
+
+          <!-- Stage 4 -->
+          <div class="dt-stage-card">
+            <div class="dt-stage-num">04</div>
+            <div class="dt-stage-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Stage 4: Prototype</h3>
+            <p class="dt-subtitle">Interactive Web Architecture</p>
+            <ul>
+              <li>Semantic HTML5 layout with mobile-first responsive flex/grid.</li>
+              <li>Vanilla JavaScript ES6+ state management without external framework bloat.</li>
+              <li>Direct <code>tel:</code> protocol integration for mobile device auto-dialing.</li>
+              <li>Google Maps GPS query links for immediate driving directions.</li>
+            </ul>
+          </div>
+
+          <!-- Stage 5 -->
+          <div class="dt-stage-card">
+            <div class="dt-stage-num">05</div>
+            <div class="dt-stage-icon"><i class="fa-solid fa-vial-circle-check"></i></div>
+            <h3>Stage 5: Test</h3>
+            <p class="dt-subtitle">Evaluation &amp; Feedback Loop</p>
+            <ul>
+              <li>Tested donor registration with validation and confirmation dialogs.</li>
+              <li>Tested instant filtering across various blood groups and metropolitan cities.</li>
+              <li>Verified that emergency dial actions trigger telephony directly without latency.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Viva Q&A Accordion -->
+        <div class="viva-qa-section">
+          <h3 class="viva-qa-title"><i class="fa-solid fa-graduation-cap"></i> College Viva Exam Defense Q&amp;A</h3>
+          
+          <div class="accordion-group">
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span>Q1: What is the primary social impact and motivation behind project LIFELINE?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  <strong>Answer:</strong> LIFELINE addresses the critical "Golden Hour" delay during medical emergencies. Traditional hospital directories and social media searches are fragmented, full of invalid numbers, and require logins. LIFELINE offers an instant, zero-barrier interface that connects citizens with verified emergency hotlines, nearby hospital trauma desks, and voluntary blood donors.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span>Q2: Why did you choose LocalStorage instead of a remote database for this prototype?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  <strong>Answer:</strong> LocalStorage provides 100% offline persistence, instant read/write times without network latency, and requires zero paid API keys or backend server maintenance. This makes the system ideal for demonstrating emergency readiness, user privacy, and rapid client-side responsiveness.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span>Q3: How does the system handle medical liability and emergency safety?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  <strong>Answer:</strong> LIFELINE adheres strictly to ethical medical informatics:
+                  <br>1. All donor records are explicitly labeled as demonstration data unless officially verified.
+                  <br>2. It does not make false real-time claims regarding available hospital beds or live GPS ambulance tracking.
+                  <br>3. It features persistent warnings directing users to call 112/108 immediately rather than waiting for web forms.
+                </p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-btn">
+                <span>Q4: How do the direct phone buttons work on mobile devices?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="accordion-panel">
+                <p>
+                  <strong>Answer:</strong> All hotline and donor cards utilize HTML5 <code>tel:</code> URIs (e.g., <code>&lt;a href="tel:112"&gt;</code>). On smartphones, clicking this automatically opens the native phone dialer with the number pre-filled, saving vital seconds.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================= -->
+  <!-- MODAL: REGISTER AS A BLOOD DONOR -->
+  <!-- ========================================================================= -->
+  <div class="modal-backdrop" id="donor-modal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <div class="modal-icon text-red"><i class="fa-solid fa-droplet"></i></div>
+          <div>
+            <h3>Register as a Voluntary Blood Donor</h3>
+            <p>Your details will be stored locally to demonstrate donor listing.</p>
+          </div>
+        </div>
+        <button class="modal-close" id="close-donor-modal-btn">&times;</button>
+      </div>
+
+      <form id="donor-register-form" class="modal-form">
+        <div class="form-group">
+          <label for="reg-donor-name">Full Name *</label>
+          <input type="text" id="reg-donor-name" class="form-control" required placeholder="e.g. Rahul Sharma">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-donor-blood">Blood Group *</label>
+            <select id="reg-donor-blood" class="form-control" required>
+              <option value="">Select Blood Group</option>
+              <option value="A+">A+ (A Positive)</option>
+              <option value="A-">A- (A Negative)</option>
+              <option value="B+">B+ (B Positive)</option>
+              <option value="B-">B- (B Negative)</option>
+              <option value="O+">O+ (O Positive)</option>
+              <option value="O-">O- (O Negative)</option>
+              <option value="AB+">AB+ (AB Positive)</option>
+              <option value="AB-">AB- (AB Negative)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-donor-city">City / State *</label>
+            <input type="text" id="reg-donor-city" class="form-control" required placeholder="e.g. New Delhi, Mumbai, Pune">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reg-donor-phone">Phone / Contact Number *</label>
+            <input type="tel" id="reg-donor-phone" class="form-control" required placeholder="10-digit mobile number" pattern="[0-9]{10}">
+          </div>
+
+          <div class="form-group">
+            <label for="reg-donor-age">Age (Years) *</label>
+            <input type="number" id="reg-donor-age" class="form-control" required min="18" max="65" value="21">
+          </div>
+        </div>
+
+        <div class="form-checkbox-group">
+          <input type="checkbox" id="reg-donor-consent" required>
+          <label for="reg-donor-consent">I confirm I am between 18-65 years old, weigh at least 45kg, and consent to list demo donor information for educational purposes.</label>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="cancel-donor-modal-btn">Cancel</button>
+          <button type="submit" class="btn-primary-red"><i class="fa-solid fa-check"></i> Submit Registration</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- MODAL: CONFIRM DELETION -->
+  <!-- ========================================================================= -->
+  <div class="modal-backdrop" id="delete-modal">
+    <div class="modal-dialog modal-dialog-sm">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <div class="modal-icon text-red"><i class="fa-solid fa-trash-can"></i></div>
+          <h3>Confirm Record Removal</h3>
+        </div>
+        <button class="modal-close" id="close-delete-modal-btn">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="delete-modal-message">Are you sure you want to delete this demonstration record? This action cannot be undone.</p>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="cancel-delete-btn">Cancel</button>
+        <button type="button" class="btn-danger" id="confirm-delete-btn">Yes, Delete Record</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================= -->
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <!-- ========================================================================= -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ========================================================================= -->
+  <!-- FOOTER -->
+  <!-- ========================================================================= -->
+  <footer class="app-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <div class="brand-logo footer-logo">
+          <div class="brand-badge"><i class="fa-solid fa-hand-holding-medical"></i></div>
+          <span class="brand-name">LIFELINE</span>
+        </div>
+        <p class="footer-desc">
+          LIFELINE is an academic healthcare innovation platform engineered using the 5-stage Design Thinking methodology. Helping citizens access critical emergency contacts without latency.
+        </p>
+        <p class="footer-tagline">"Every Second Matters. Every Life Counts."</p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Healthcare Hub</h4>
+        <ul>
+          <li><a href="#" data-navigate="donors"><i class="fa-solid fa-angle-right"></i> Blood Donors</a></li>
+          <li><a href="#" data-navigate="hospitals"><i class="fa-solid fa-angle-right"></i> Hospital Finder</a></li>
+          <li><a href="#" data-navigate="ambulance"><i class="fa-solid fa-angle-right"></i> Ambulance Services</a></li>
+          <li><a href="#" data-navigate="contacts"><i class="fa-solid fa-angle-right"></i> Emergency Contacts</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Academic Project</h4>
+        <ul>
+          <li><a href="#" data-navigate="design-thinking"><i class="fa-solid fa-angle-right"></i> Design Thinking Stages</a></li>
+          <li><a href="#" data-navigate="design-thinking"><i class="fa-solid fa-angle-right"></i> Viva Defense Questions</a></li>
+          <li><a href="#" data-navigate="dashboard"><i class="fa-solid fa-angle-right"></i> My Dashboard</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-emergency-col">
+        <h4>Emergency Toll-Free</h4>
+        <div class="footer-hotlines">
+          <div class="f-hotline"><span class="f-num">112</span> <span>National Emergency</span></div>
+          <div class="f-hotline"><span class="f-num">108</span> <span>Ambulance Service</span></div>
+          <div class="f-hotline"><span class="f-num">102</span> <span>Maternal Free Transport</span></div>
+          <div class="f-hotline"><span class="f-num">104</span> <span>Health Advisory Helpline</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Medical & Academic Disclaimer -->
+    <div class="footer-disclaimer-strip">
+      <div class="container disclaimer-content">
+        <p>
+          <strong>Emergency &amp; Medical Disclaimer:</strong> LIFELINE is an academic prototype developed for a college engineering &amp; design thinking course. Sample hospitals, blood donors, and ambulance numbers are provided for demonstration. In acute life-threatening situations, always call <strong>112 / 108</strong> directly on your telephone.
+        </p>
+        <p class="copyright-line">&copy; 2026 LIFELINE Healthcare System. 100% Client-Side LocalStorage Prototype.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
